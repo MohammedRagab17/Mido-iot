@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="midoGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#midoGrad)" fill-opacity="0.16" stroke="url(#midoGrad)" stroke-width="2.5"/>
+  <path d="M18 42V22L32 34L46 22V42" stroke="url(#midoGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="22" r="3.5" fill="#22D3EE"/>
+  <circle cx="32" cy="34" r="3.5" fill="#818CF8"/>
+  <circle cx="46" cy="22" r="3.5" fill="#22D3EE"/>
+</svg>
